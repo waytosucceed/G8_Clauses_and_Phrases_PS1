@@ -1,0 +1,206 @@
+{
+  "heading": "G8_Clauses and Phrases(MCQs)",
+  "topics": [
+    {
+      "heading": "Clauses and Phrases(MCQs)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following contains a dependent clause?"
+    ],
+    "options": [
+      { "text": "The car stopped suddenly." },
+      { "text": "I couldn’t hear her over the noise." },
+      { "text": "While the teacher explained the rules" },
+      { "text": "They watched a movie last night." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Choose the sentence where the appositive phrase is placed correctly."
+    ],
+    "options": [
+      { "text": "My dog barks a lot, a golden retriever." },
+      { "text": "My dog, a golden retriever, barks a lot." },
+      { "text": "A golden retriever my dog barks a lot." },
+      { "text": "My dog barks a golden retriever, a lot." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which group of words is a phrase but not a clause?"
+    ],
+    "options": [
+      { "text": "Because she was late" },
+      { "text": "The boy who wears glasses" },
+      { "text": "Running through the forest" },
+      { "text": "Although they waited outside" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Which sentence contains an independent clause that could stand alone?"
+    ],
+    "options": [
+      { "text": "We stayed at the library" },
+      { "text": "Because it was too noisy" },
+      { "text": "Even though the lights were off" },
+      { "text": "While they were playing" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What is the underlined part of the sentence below?<br>We were surprised <b><u>by the sudden noise</u></b>."
+    ],
+    "options": [
+      { "text": "Dependent Clause" },
+      { "text": "Phrase" },
+      { "text": "Independent clause" },
+      { "text": "None of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which of the following is a clause, not a phrase?"
+    ],
+    "options": [
+      { "text": "Over the broken fence" },
+      { "text": "After she spoke" },
+      { "text": "On the high hill" },
+      { "text": "With great energy" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which sentence uses an appositive phrase correctly?"
+    ],
+    "options": [
+      { "text": "The city is beautiful in spring." },
+      { "text": "The artist painted quietly, with a brush." },
+      { "text": "My uncle lives in Auckland." },
+      { "text": "The insect, a large cockroach, crawled under the fridge." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which of the following is an independent clause?"
+    ],
+    "options": [
+      { "text": "If the rain stops" },
+      { "text": "Before the movie begins" },
+      { "text": "We made popcorn and watched a show" },
+      { "text": "After she finishes her homework" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "What type of phrase is underlined below?<br>The children ran <b><u>into the playground</u></b> laughing and shouting."
+    ],
+    "options": [
+      { "text": "Verb phrase" },
+      { "text": "Noun phrase" },
+      { "text": "Prepositional phrase" },
+      { "text": "Appositive phrase" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Identify the dependent clause in the sentence below:<br><b>She smiled when she saw the gift.</b>"
+    ],
+    "options": [
+      { "text": "She smiled" },
+      { "text": "When she saw the gift" },
+      { "text": "The gift" },
+      { "text": "She saw the gift" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Which of the following contains only a phrase?"
+    ],
+    "options": [
+      { "text": "Since she left early" },
+      { "text": "Down the road" },
+      { "text": "Although they tried their best" },
+      { "text": "Because I was tired" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the function of the appositive phrase in this sentence?<br><b>My cousin, <u>a skilled swimmer</u>, practices every morning.</b>"
+    ],
+    "options": [
+      { "text": "It introduces a new topic" },
+      { "text": "It replaces the subject" },
+      { "text": "It gives more information about the noun" },
+      { "text": "It adds a verb to the sentence" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Which sentence contains an independent clause that stands alone?"
+    ],
+    "options": [
+      { "text": "While he fixed the broken bike" },
+      { "text": "When the teacher arrived" },
+      { "text": "They left the room quietly" },
+      { "text": "If the train comes late" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Identify the underlined phrase in this sentence:<br>She walked <b><u>with confidence and purpose</u></b> into the meeting."
+    ],
+    "options": [
+      { "text": "Adjective phrase" },
+      { "text": "Prepositional phrase" },
+      { "text": "Appositive phrase" },
+      { "text": "Noun clause" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which sentence includes a dependent clause and an independent clause?"
+    ],
+    "options": [
+      { "text": "He brushed the dog with a soft brush." },
+      { "text": "If you want to come, you can ride with us." },
+      { "text": "Over the hill and across the field" },
+      { "text": "The girl beside the window smiled." }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
